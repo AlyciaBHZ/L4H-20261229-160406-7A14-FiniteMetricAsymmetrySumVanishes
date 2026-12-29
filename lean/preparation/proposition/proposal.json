@@ -1,0 +1,81 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let (X, d) be a finite metric space",
+      "id": "domain",
+      "lean_fragment": "∀ (X : Type) [Fintype X] [Nonempty X] (d : X → X → ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Then ℓ(x) = 0 for every x ∈ X.",
+      "id": "conclusion",
+      "lean_fragment": "∀ x, (∑ y : X, (d x y - d y x)) = 0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-9e76a66dde708c5db30e06ea587eaf354405b002",
+  "reading": {
+    "en": {
+      "contribution": "The pointwise sum of distance asymmetries vanishes on every finite metric space.",
+      "credit": "The assertion and source notation are from Yaé U. Gaba in the cited edition.",
+      "motivation": "This explicitly formalizes the finite metric implication independently of the asymmetric examples.",
+      "statement": "The pointwise sum of distance asymmetries vanishes on every finite metric space.",
+      "title": "Pointwise asymmetry sums on finite metric spaces"
+    },
+    "zh": {
+      "contribution": "有限度量空间的每个点，其距离反对称差的行和都为零。",
+      "credit": "命题和原始记号来自 Yaé U. Gaba 的固定版预印本。",
+      "motivation": "独立核验有限度量情形的零行和结论，供与非对称例子比较。",
+      "statement": "有限度量空间的每个点，其距离反对称差的行和都为零。",
+      "title": "有限度量空间的逐点反对称差行和"
+    }
+  },
+  "repository": "lean4human/L4H-20261229-160406-7A14-FiniteMetricAsymmetrySumVanishes",
+  "review_scope": {
+    "boundary_cases": "A singleton has one self term equal to zero. Adding the same zero term is harmless for every finite set.",
+    "correspondence": {
+      "conclusion": "The pointwise sum of distance asymmetries vanishes on every finite metric space.",
+      "correspondence": "The distance is represented by a real-valued function with the exact diagonal, triangle and separation constraints when required. Summing over all points has the same value as removing the current point because its self difference is zero.",
+      "definitions": "A finite real-valued separated quasi-metric satisfies nonnegativity, a zero diagonal, the triangle inequality, and separation by two zero distances. Symmetry is then required.",
+      "hypotheses": "Let the underlying type be finite and nonempty and let its separated quasi-metric be symmetric.",
+      "reviewer": "site-review-VAzjrpjouRtJ5ePxo0cS2QF4q0qYPYANze8ECkRp1C0",
+      "scope": "This point uses only the named claim inside Section 3 and retains the exact finite domain.",
+      "source_statement": "The pointwise sum of distance asymmetries vanishes on every finite metric space."
+    },
+    "dependencies": "Lean 4 with the pinned Mathlib real-number, finite-sum and finite-type definitions.",
+    "domains": "Let the underlying type be finite and nonempty and let its separated quasi-metric be symmetric.",
+    "nonvacuity": "The finite domains include ordinary metrics and the explicitly stated finite quasi-metrics. The definitions do not force symmetry unless it is an explicit hypothesis or the assertion being tested.",
+    "preparer": "site-publication-9e76a66dde708c5db30e06ea587eaf354405b002",
+    "reviewer": "site-review-VAzjrpjouRtJ5ePxo0cS2QF4q0qYPYANze8ECkRp1C0",
+    "source_sha256": "51732b3e5e2909d87c673d97da6170b06b4ef5829d83942f13ce755fa7276a6d",
+    "target_digest": "44c7fd859d726ed3796406db1de21af491227cbc8557aa60b31250b48405a6a8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Yaé U. Gaba"
+    ],
+    "locator": "Section 3, page 5, Proposition 3.1, first implication",
+    "path": "README.md",
+    "prior_credit": "Yaé U. Gaba states this claim in the first arXiv edition.",
+    "revision": "9e76a66dde708c5db30e06ea587eaf354405b002",
+    "sha256": "51732b3e5e2909d87c673d97da6170b06b4ef5829d83942f13ce755fa7276a6d"
+  },
+  "source_digest": "51732b3e5e2909d87c673d97da6170b06b4ef5829d83942f13ce755fa7276a6d",
+  "sources": {
+    "README.md": {
+      "sha256": "51732b3e5e2909d87c673d97da6170b06b4ef5829d83942f13ce755fa7276a6d"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef finiteT0QuasiMetric (X : Type) (d : X → X → ℝ) : Prop :=\n  (∀ x y, 0 ≤ d x y) ∧ (∀ x, d x x = 0) ∧\n  (∀ x y z, d x z ≤ d x y + d y z) ∧\n  (∀ x y, d x y = 0 → d y x = 0 → x = y)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (X : Type) [Fintype X] [Nonempty X] (d : X → X → ℝ),\n    finiteT0QuasiMetric X d → (∀ x y, d x y = d y x) →\n    ∀ x, (∑ y : X, (d x y - d y x)) = 0\n",
+    "state": "preparing",
+    "target_digest": "44c7fd859d726ed3796406db1de21af491227cbc8557aa60b31250b48405a6a8"
+  },
+  "target_id": "proposition"
+}

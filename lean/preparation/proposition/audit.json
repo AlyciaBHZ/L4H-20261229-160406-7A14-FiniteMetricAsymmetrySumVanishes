@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The singleton sum contains just its diagonal zero. An empty carrier would have no point to check and adds no nonvacuous case.",
+      "clause": "domain",
+      "conclusion": "For every fixed point the difference against each other point is zero. Adding the diagonal zero leaves the same finite sum.",
+      "definitions": "The hypotheses encode nonnegativity, diagonal zero, the triangle inequality and mutual-zero separation before adding symmetry.",
+      "dependencies": "Section 2 Definition 2.1 excludes the diagonal, and the zero diagonal summand in the Lean finite sum makes that convention equivalent.",
+      "hypotheses": "Symmetry is the only fact needed to evaluate the summand. Together with separation and the quasi-metric conditions it gives a metric.",
+      "nonvacuity": "The usual distance on two points with both off-diagonal entries one meets the hypotheses and has both row sums zero.",
+      "quantifiers": "The carrier type has a Fintype instance and the result ranges over every point of every symmetric real-valued distance supplied.",
+      "scope_and_credit": "This tracks the first implication of Proposition 3.1 on page 5 of the assigned edition, independently of its converse witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The singleton sum contains just its diagonal zero. An empty carrier would have no point to check and adds no nonvacuous case.",
+      "clause": "conclusion",
+      "conclusion": "At each fixed point substitute d x y equal to d y x, reducing the summand and consequently the entire finite sum to zero.",
+      "definitions": "The hypotheses encode nonnegativity, diagonal zero, the triangle inequality and mutual-zero separation before adding symmetry.",
+      "dependencies": "Section 2 Definition 2.1 excludes the diagonal, and the zero diagonal summand in the Lean finite sum makes that convention equivalent.",
+      "hypotheses": "Symmetry is the only fact needed to evaluate the summand. Together with separation and the quasi-metric conditions it gives a metric.",
+      "nonvacuity": "The usual distance on two points with both off-diagonal entries one meets the hypotheses and has both row sums zero.",
+      "quantifiers": "The carrier type has a Fintype instance and the result ranges over every point of every symmetric real-valued distance supplied.",
+      "scope_and_credit": "This tracks the first implication of Proposition 3.1 on page 5 of the assigned edition, independently of its converse witness.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3249cb1193e2bedf2b6eac1f0431708042be7db0c10dd2e39b464b11bf722ac2",
+  "repository": "lean4human/L4H-20261229-160406-7A14-FiniteMetricAsymmetrySumVanishes",
+  "reviewer_operation": "site-review-VAzjrpjouRtJ5ePxo0cS2QF4q0qYPYANze8ECkRp1C0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first fragment gives the finite real distance domain. Nonnegativity, diagonal zero, triangle and separation are checked in the exact Lean predicate. Symmetry gives zero at each term, and including the diagonal leaves the same pointwise sum as in the original definition.",
+  "source_digest": "51732b3e5e2909d87c673d97da6170b06b4ef5829d83942f13ce755fa7276a6d",
+  "target_id": "proposition"
+}
