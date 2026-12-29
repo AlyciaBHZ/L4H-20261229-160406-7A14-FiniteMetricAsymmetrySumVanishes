@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261229-160406-7A14-FiniteMetricAsymmetrySumVanishes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "44c7fd859d726ed3796406db1de21af491227cbc8557aa60b31250b48405a6a8",
+      "source": {
+        "revision": "9e76a66dde708c5db30e06ea587eaf354405b002",
+        "path": "README.md",
+        "sha256": "51732b3e5e2909d87c673d97da6170b06b4ef5829d83942f13ce755fa7276a6d",
+        "authors": [
+          "Yaé U. Gaba"
+        ],
+        "locator": "Section 3, page 5, Proposition 3.1, first implication",
+        "prior_credit": "Yaé U. Gaba states this claim in the first arXiv edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "The pointwise sum of distance asymmetries vanishes on every finite metric space.",
+          "title": "Pointwise asymmetry sums on finite metric spaces",
+          "value": "This explicitly formalizes the finite metric implication independently of the asymmetric examples."
+        },
+        "zh": {
+          "statement": "有限度量空间的每个点，其距离反对称差的行和都为零。",
+          "title": "有限度量空间的逐点反对称差行和",
+          "value": "独立核验有限度量情形的零行和结论，供与非对称例子比较。"
+        }
+      }
+    }
+  }
 }
