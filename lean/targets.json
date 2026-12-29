@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "44c7fd859d726ed3796406db1de21af491227cbc8557aa60b31250b48405a6a8",
-      "source": {
-        "revision": "9e76a66dde708c5db30e06ea587eaf354405b002",
-        "path": "README.md",
-        "sha256": "51732b3e5e2909d87c673d97da6170b06b4ef5829d83942f13ce755fa7276a6d",
-        "authors": [
-          "Yaé U. Gaba"
-        ],
-        "locator": "Section 3, page 5, Proposition 3.1, first implication",
-        "prior_credit": "Yaé U. Gaba states this claim in the first arXiv edition."
-      },
       "reading": {
         "en": {
           "statement": "The pointwise sum of distance asymmetries vanishes on every finite metric space.",
@@ -35,7 +23,43 @@
           "title": "有限度量空间的逐点反对称差行和",
           "value": "独立核验有限度量情形的零行和结论，供与非对称例子比较。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A singleton has one self term equal to zero. Adding the same zero term is harmless for every finite set.",
+        "correspondence": {
+          "conclusion": "The pointwise sum of distance asymmetries vanishes on every finite metric space.",
+          "correspondence": "The distance is represented by a real-valued function with the exact diagonal, triangle and separation constraints when required. Summing over all points has the same value as removing the current point because its self difference is zero.",
+          "definitions": "A finite real-valued separated quasi-metric satisfies nonnegativity, a zero diagonal, the triangle inequality, and separation by two zero distances. Symmetry is then required.",
+          "hypotheses": "Let the underlying type be finite and nonempty and let its separated quasi-metric be symmetric.",
+          "reviewer": "site-review-VAzjrpjouRtJ5ePxo0cS2QF4q0qYPYANze8ECkRp1C0",
+          "scope": "This point uses only the named claim inside Section 3 and retains the exact finite domain.",
+          "source_statement": "The pointwise sum of distance asymmetries vanishes on every finite metric space."
+        },
+        "dependencies": "Lean 4 with the pinned Mathlib real-number, finite-sum and finite-type definitions.",
+        "domains": "Let the underlying type be finite and nonempty and let its separated quasi-metric be symmetric.",
+        "evidence": {
+          "audit_sha256": "22430404b3d6831d873585bb5d652a325d7b30c8ad6b610ee2136a262d4a9bbc",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3249cb1193e2bedf2b6eac1f0431708042be7db0c10dd2e39b464b11bf722ac2"
+        },
+        "nonvacuity": "The finite domains include ordinary metrics and the explicitly stated finite quasi-metrics. The definitions do not force symmetry unless it is an explicit hypothesis or the assertion being tested.",
+        "preparer": "site-publication-9e76a66dde708c5db30e06ea587eaf354405b002",
+        "reviewer": "site-review-VAzjrpjouRtJ5ePxo0cS2QF4q0qYPYANze8ECkRp1C0",
+        "source_sha256": "51732b3e5e2909d87c673d97da6170b06b4ef5829d83942f13ce755fa7276a6d",
+        "target_digest": "44c7fd859d726ed3796406db1de21af491227cbc8557aa60b31250b48405a6a8"
+      },
+      "source": {
+        "authors": [
+          "Yaé U. Gaba"
+        ],
+        "locator": "Section 3, page 5, Proposition 3.1, first implication",
+        "path": "README.md",
+        "prior_credit": "Yaé U. Gaba states this claim in the first arXiv edition.",
+        "revision": "9e76a66dde708c5db30e06ea587eaf354405b002",
+        "sha256": "51732b3e5e2909d87c673d97da6170b06b4ef5829d83942f13ce755fa7276a6d"
+      },
+      "state": "ready",
+      "target_digest": "44c7fd859d726ed3796406db1de21af491227cbc8557aa60b31250b48405a6a8"
     }
   }
 }
